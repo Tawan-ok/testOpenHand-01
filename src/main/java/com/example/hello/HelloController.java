@@ -7,8 +7,8 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class HelloController {
 
-    @GetMapping("/hello")
-    public HelloResponse hello(@RequestParam(required = false) String name) {
+    @GetMapping("/greeting")
+    public HelloResponse greeting(@RequestParam(required = false) String name) {
         String message = (name != null && !name.isBlank())
             ? "Hello, " + name + "!"
             : "Hello, World!";
